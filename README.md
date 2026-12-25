@@ -10,7 +10,7 @@ RAPTOR is an agent-driven optimization framework that searches for the best high
 Requires Python 3.12+.
 
 ```bash
-git clone https://github.com/Joy1Ren/RAPTOR.git
+git clone https://github.com/mitdbg/RAPTOR.git
 cd RAPTOR
 pip install -e .                # RAPTOR only
 pip install -r requirements.txt # RAPTOR + what the included benchmarks need
@@ -72,5 +72,16 @@ paths), a `quality_evaluator.py` (how a plan's output is scored), and your datas
 
 ## Papers
 
-<!-- TODO -->
+```
+@misc{ren2026agentdrivenoptimizationsemanticquery,
+      title={Agent-Driven Optimization for Semantic Query Plans}, 
+      author={Joy Ren and Matthew Russo and Michael Cafarella and Tim Kraska and Samuel Madden},
+      year={2026},
+      eprint={2612.26961},
+      archivePrefix={arXiv},
+      primaryClass={cs.DB},
+      url={https://arxiv.org/abs/2612.26961}, 
+}
+```
+
 Experimental results can be found in this Google Drive folder: https://drive.google.com/drive/folders/1s3ILh2eFhORKjDoxKvZyFBVJRyE0NxaC?usp=sharing
